@@ -1,4 +1,3 @@
-import Head from 'next/head';
 import Link from 'next/link';
 
 import Layout from '../components/layout';
@@ -17,10 +16,6 @@ export default function Home() {
 
   return (
     <Layout home>
-      <Head>
-        <title>Personal Website</title>
-      </Head>
-
       <section className={utilStyles.headingMd}>
         <p>
           I currently work as an AI platform engineer with <a href="https://www.woflow.com">Woflow</a>.
