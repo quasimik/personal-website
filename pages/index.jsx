@@ -11,7 +11,7 @@ const projectNames = {
   'poker': 'Estimation poker',
 };
 
-const resumeUrl = "https://drive.google.com/file/d/0B0k7_-vr1Q5MbVlGN252V3VaMXc/view?usp=sharing&resourcekey=0-X0IJb_u0Nbdxj77d6Vf1og";
+const resumeUrl = "/resume";
 
 export default function Home() {
 
