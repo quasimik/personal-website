@@ -8,7 +8,7 @@ import utilStyles from '../styles/utils.module.css';
 import Navbar from './navbar'
 
 const name = 'Michael Liu';
-export const siteTitle = 'Michael\'s Personal Website';
+export const siteTitle = name;
 
 export default function Layout({ children, home, title, navbarProps = {} }) {
   return (
